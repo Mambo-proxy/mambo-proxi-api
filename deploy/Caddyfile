@@ -44,3 +44,6 @@ www.{$WEB_DOMAIN} {
 	# X-Forwarded-For posé par Caddy : l'API (trust proxy = 1 en production) en tire l'adresse du visiteur.
 	reverse_proxy api:4000
 }
+
+# Sites annexes (prototype de gestion : demo.mamboproxi.com), gardés dans le volume caddy-data.
+import /data/sites/*.caddy
